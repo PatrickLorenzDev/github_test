@@ -1,2 +1,2 @@
 hallo welt
-hallo welt zurück
+dieser Versuch dient nur dem verständnis wie Vs code mit github funktioniert
